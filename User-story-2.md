@@ -8,6 +8,3 @@
 ## Objectifs pour la prochaine séance (20 mars)
 - Mettre au point le protocole Register. Ce protocole permettra à l'utilisateur de se créer un login et un mot de passe.
 - Commencer à mettre au point un début d'interface de chat.
-
-## Ce qui a été fait jusqu'au 20 mars
-- A venir
