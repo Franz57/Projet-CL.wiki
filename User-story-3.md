@@ -2,4 +2,6 @@
 
 ## Réalisations durant la séance
 
-## Objectifs pour la prochaine séance
+## Objectifs du sprint 3 (20 mars - )
+
+## Objectifs réalisés durant le sprint 3
