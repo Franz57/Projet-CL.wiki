@@ -8,6 +8,7 @@
 ## Objectifs du sprint 2 (06 mars - 20 mars)
 - Mettre au point le protocole Register. Ce protocole permettra à l'utilisateur de se créer un login et un mot de passe.
 - Commencer à mettre au point un début d'interface de chat.
+- Établir un diagramme de classe de fin de sprint 2
 
 ## Objectifs réalisés durant le sprint 2
 - A venir
