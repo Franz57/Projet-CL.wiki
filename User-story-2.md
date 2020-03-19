@@ -13,3 +13,4 @@
 ## Objectifs réalisés durant le sprint 2
 Les objectifs que nous nous étions fixés pour le sprint 2 étaient assez bas, ce qui s'avère être une bonne chose vu les circonstances actuelles. En effet, la dynamique de groupe s'est vue ralentie à cause de la fermeture de l'école, ainsi que l'état de santé de l'un de nos camarades. Du travail a tout de même été fourni, voici ce qui a été réalisé : 
 - Une classe MainUI a été créée. Elle comprend une fenêtre à droite qui contiendra la liste des utilisateurs connectés. Dans cette fenêtre, nous trouvons des onglets qui correspondent aux différentes discussions ouvertes avec des utilisateurs. Ces onglets ont les propriétés de la classe GroupTab.
+- Le ProtocoleRegister a été mis en place et relié avec l'interface graphique, cependant, la classe n'est pas encore totalement fonctionnelle puisque nous sommes dans l'incapacité d'ajouter de nouveaux utilisateurs
