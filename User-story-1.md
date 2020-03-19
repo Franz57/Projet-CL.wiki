@@ -6,7 +6,7 @@
 - Créer une IHM fonctionnelle pour pouvoir se connecter au serveur uniquement.
 
 
-## Ce qui a été réalisé jusqu'au 06 mars
+## Ce qui a été réalisé durant le sprint 1
 Création des classes : 
 - ProtocoleLogin (qui est une classe de type ClientTCP permettant d'envoyer les informations de connexion au serveur, login et mdp)
 - ReceptionLogin (qui est une classe de type ServeurTCP permettant l'écoute d'une nouvelle connexion, et pouvant donc recevoir un login et un mot de passe)
