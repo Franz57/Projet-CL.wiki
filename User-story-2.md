@@ -5,9 +5,9 @@
 - Le fichier d'identifiants a été réécrit en binaire pour faciliter la lecture et l'écriture.
 
 
-## Objectifs pour la prochaine séance (20 mars)
+## Objectifs du sprint 2 (06 mars - 20 mars)
 - Mettre au point le protocole Register. Ce protocole permettra à l'utilisateur de se créer un login et un mot de passe.
 - Commencer à mettre au point un début d'interface de chat.
 
-## Objectifs réalisés
+## Objectifs réalisés durant le sprint 2
 - A venir
