@@ -11,4 +11,5 @@
 - Établir un diagramme de classe de fin de sprint 2
 
 ## Objectifs réalisés durant le sprint 2
-- A venir
+Les objectifs que nous nous étions fixés pour le sprint 2 étaient assez bas, ce qui s'avère être une bonne chose vu les circonstances actuelles. En effet, la dynamique de groupe s'est vue ralentie à cause de la fermeture de l'école, ainsi que l'infection par le virus de l'un de nos camarades. Du travail a tout de même été fourni, voici ce qui a été réalisé : 
+- A remplir
