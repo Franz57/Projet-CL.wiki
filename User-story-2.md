@@ -16,3 +16,4 @@ Les objectifs que nous nous étions fixés pour le sprint 2 étaient assez bas, 
 - L'esthétique des fenêtres a été largement améliorée.
 - Le ProtocoleRegister a été mis en place et relié avec l'interface graphique. L'utilisateur peut se créer un nouveau compte depuis l'interface de login. L'implémentation d'erreurs lorsque le mot de passe et sa confirmation sont différents a également été faite.
 - Diagramme de classe
+Les objectifs ont tous été réalisés durant ce sprint.
