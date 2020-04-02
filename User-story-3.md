@@ -11,6 +11,7 @@ Les objectifs du sprint 3 doivent être vus à la hausse par rapport au dernier 
 - Établir un diagramme de classe de fin de sprint 3
 - Faire en sorte qu'on l'on puisse passer du protocole login au protocole register sans que tout plante. Le tout en passant par MonGrosProtocole.
 - Régler les problèmes de contexte.
+- Affichage de la liste des utilisateurs
 
 ## Objectifs réalisés durant le sprint 3
 - Le diagramme du sprint 3 a été fait.
