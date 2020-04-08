@@ -15,5 +15,7 @@ Les objectifs du sprint 3 doivent être vus à la hausse par rapport au dernier 
 
 ## Objectifs réalisés durant le sprint 3
 - Le diagramme du sprint 3 a été fait.
-- Les problèmes de protocole ont enfin été résolus. Nous pouvons désormais passer de login à resgister et inversement, et autant de fois qu'on le souhaite. 
+- Les problèmes de protocole ont enfin été résolus. Nous pouvons désormais passer de login à resgister et inversement, et autant de fois qu'on le souhaite. Désormais, il n'y a que le MonGrosClient qui se connecte au serveur, les autres protocoles (login, register ou chat) sont appelés dans le MonGrosProtocole. 
 - Une classe LeContext et une classe User ont été créé. LeContext implémente Icontext. 
+
+Suite au sprint 3, nous avons une architecture de création de compte et de login totalement fonctionnelle. Nous avons également quelques bribes de code pour le chat, mais nous ne pouvons pas encore le tester afin de voir si tout fonctionne correctement. Nous verrons cela dans le dernier sprint.
