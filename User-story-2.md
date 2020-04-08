@@ -15,6 +15,6 @@ Les objectifs que nous nous étions fixés pour le sprint 2 étaient assez bas, 
 - Une classe MainUI a été créée. Elle comprend une fenêtre à droite qui contiendra la liste des utilisateurs connectés. Dans cette fenêtre, nous trouvons des onglets qui correspondent aux différentes discussions ouvertes avec des utilisateurs. Ces onglets ont les propriétés de la classe GroupTab.
 - L'esthétique des fenêtres a été largement améliorée.
 - Le ProtocoleRegister a été mis en place et relié avec l'interface graphique. L'utilisateur peut se créer un nouveau compte depuis l'interface de login. L'implémentation d'erreurs lorsque le mot de passe et sa confirmation sont différents a également été faite.
-- Diagramme de classe
+- Diagramme de classe du sprint 2
 
-Les objectifs ont tous été réalisés durant ce sprint.
+Heureusement, les objectifs ont tous été réalisés durant ce sprint.
