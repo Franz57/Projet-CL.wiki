@@ -12,7 +12,8 @@
 
 ## Objectifs réalisés durant le sprint 4 jusqu'à la fin du projet
 
-- A remplir
+- Ajout de getter dans les protocoles afin de pouvoir récupérer le nom de l'utilisateur qui effectue une action
+- LeContexte est une classe qui gère le contexte de chaque utilisateur et qui contient des méthodes propres à différentes actions comme la connexion, les envois de message, etc.
 
 
 ## Etat des lieux du projet fini
