@@ -12,4 +12,5 @@ Création des classes :
 - ReceptionLogin (qui est une classe de type ServeurTCP permettant l'écoute d'une nouvelle connexion, et pouvant donc recevoir un login et un mot de passe)
 - LoginUI (qui est une classe d'interface permettant au client d'entrer ses informations de login. Cette classe va créer une classe ProtocoleLogin qui servira à se loger au serveur)
 - Création d'un fichier login contenant tous les login et mdp des utilisateurs
+
 Les objectifs fixés lors de la première séance pour le sprint 1 on été tous accomplis. Nous envisageons de les revoir à la hausse pour le sprint 2
