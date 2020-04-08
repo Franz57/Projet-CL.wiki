@@ -8,7 +8,7 @@
 - Établir un diagramme de classe de fin de projet
 - Faire un protocole pour le chat afin que les différents utilisateurs puissent converser
 - Faire en sorte qu'une fois logué, un utilisateur est redirigé vers l'interface graphique de chat.
-
+- Mettre au propre le code
 
 ## Objectifs réalisés durant le sprint 4 jusqu'à la fin du projet
 
