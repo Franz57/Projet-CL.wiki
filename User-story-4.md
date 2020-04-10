@@ -18,3 +18,8 @@
 - Possibilité de créer des groupes
 - On peut se logout correctement
 
+Le dernier sprint était le plus éprouvant puisqu'il restait pas mal de travail à faire, mais la plupart des objectifs ont été atteints. 
+
+Nos points forts : Nous avons pu mettre en place un logiciel fonctionnel, comportant plein de fonctionnalités, et le tout en respectant la méthode Agile ainsi que la méthode SOLID
+
+Nos points faibles : Nous avons malheureusement fait le choix de mettre de côté les test unitaires. En effet, au vu des circonstances actuelles (COVID, charge de travail, problèmes de santé, etc.), nous avons préféré nous concentrer sur le code pur, et nous avons délaissé la partie test. Et pour cela, nous vous prions de bien vouloir nous excuser
