@@ -13,5 +13,5 @@
 - servPattern : package a ne pas toucher contenant le IContext, IProtocole, le ProcessusTransaction et le ServeurTCP
 
 Hors des packages, nous pouvons également retrouver : 
-- Les diagrammes de classe (un complet, un seulement côté client et un côté serveur
+- Les diagrammes de classe (un complet, un seulement côté client et un côté serveur). Les diagrammes sont présents à la fois au format .uml et au format .png
 - le fichier ids contenant les identifiants
