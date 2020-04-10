@@ -14,7 +14,7 @@
 
 - Ajout de getter dans les protocoles afin de pouvoir récupérer le nom de l'utilisateur qui effectue une action
 - LeContexte est une classe qui gère le contexte de chaque utilisateur et qui contient des méthodes propres à différentes actions comme la connexion, les envois de message, etc.
+- Possibilité d'envoyer des messages à un autre utilisateur
+- Possibilité de créer des groupes
+- On peut se logout correctement
 
-
-## Etat des lieux du projet fini
-- Ca marche pas
