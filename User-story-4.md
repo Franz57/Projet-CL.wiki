@@ -18,7 +18,7 @@
 - Possibilité de créer des groupes
 - On peut se logout correctement
 
-Le dernier sprint était le plus éprouvant puisqu'il restait pas mal de travail à faire, mais la plupart des objectifs ont été atteints. 
+Le dernier sprint était le plus éprouvant puisqu'il restait pas mal de travail à faire, mais la plupart des objectifs ont été atteints vu que nous avons un logiciel de chat fonctionnel.
 
 __Nos points forts__ : Nous avons pu mettre en place un logiciel fonctionnel, comportant plein de fonctionnalités, et le tout en respectant la méthode Agile ainsi que la méthode SOLID
 
